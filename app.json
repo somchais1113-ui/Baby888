@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "NINE",
+    "slug": "nine-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.nine.app"
+    },
+    "android": {
+      "package": "com.nine.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#55705B"
+      }
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icon.png",
+          "backgroundColor": "#FFF9F2",
+          "imageWidth": 160
+        }
+      ]
+    ]
+  }
+}
